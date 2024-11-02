@@ -1,4 +1,4 @@
-# Intro
+## Intro
 
 Various options from this documentation may only be available depending on the subscription Tier that you have chosen from the [RPDB Patreon Page](https://patreon.com/rpdb).
 
