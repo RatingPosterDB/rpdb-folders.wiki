@@ -86,7 +86,7 @@ You can access poster specific settings by:
 - pressing "Edit Movie Poster" or "Edit Series Poster" in the Main Menu
 - choosing how to select your poster (either by searching, or by IMDB URL / ID)
 
-### Poster specific settings include:
+**Poster specific settings include:**
 
 - Fix Match: used to fix the match if a wrong poster was downloaded for the media, this is done by pasting an IMDB ID / URL for the correct media
 - Choose Poster: this allows you to choose a different poster, the posters list can also be filtered by language
