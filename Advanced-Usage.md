@@ -92,6 +92,7 @@ You can access poster specific settings by:
 - Choose Poster: this allows you to choose a different poster, the posters list can also be filtered by language
 - Custom Poster: allows changing the poster by giving an image URL for a custom poster
 Update Ratings: when pressing this button, the poster will be updated (and thus update the ratings from the poster too)
+- Update Ratings: re-downloads the poster for this item in order to update the ratings
 - Create Poster: use this option if a poster is missing, this allows you to give both an image URL for the poster as well as add ratings manually that will be included in the poster
 - Add Badges / Label: edit the badges / labels that will be displayed on the poster
 
